@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-E20HWNN0BV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-E20HWNN0BV');
+</script>
+
+<script>
+  (function () {
+    try {
+      var stored = localStorage.getItem("dvf-theme");
+      var isDark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (isDark) document.documentElement.classList.add("dark");
+    } catch (e) {}
+  })();
+</script>
+<title>DVF Tech | Seu site deve vender enquanto você trabalha</title>
+<meta name="description" content="A DVF Tech cria sites, landing pages, sistemas web, lojas virtuais e automações que vendem 24 horas por dia. Peça um orçamento e veja sua empresa online do jeito certo.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.dvftech.com.br/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://www.dvftech.com.br/">
+<meta property="og:site_name" content="DVF Tech">
+<meta property="og:title" content="DVF Tech | Seu site deve vender enquanto você trabalha">
+<meta property="og:description" content="Sites, landing pages, sistemas web, lojas virtuais e automações que geram clientes de verdade. Peça seu orçamento.">
+<meta property="og:image" content="https://www.dvftech.com.br/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DVF Tech | Seu site deve vender enquanto você trabalha">
+<meta name="twitter:description" content="Sites, landing pages, sistemas web, lojas virtuais e automações que geram clientes de verdade.">
+<meta name="twitter:image" content="https://www.dvftech.com.br/og-image.jpg">
+
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0E17" media="(prefers-color-scheme: dark)">
+
+<link rel="icon" type="image/png" sizes="32x32" href="img/optimized/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="img/optimized/favicon-512.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/optimized/favicon-180.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "DVF Tech",
+  "description": "Criação de sites, landing pages, sistemas web, lojas virtuais, automações, manutenção e hospedagem.",
+  "url": "https://www.dvftech.com.br/",
+  "email": "dvftech2@gmail.com",
+  "telephone": "+5521984243271",
+  "areaServed": "BR",
+  "priceRange": "$$",
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Serviços DVF Tech",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criação de Sites" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Landing Pages" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas Web" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Lojas Virtuais" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Automações" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manutenção de Sites" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Hospedagem" } }
+    ]
+  }
+}
+</script>
+</head>
+<body class="bg-white dark:bg-ink transition-colors duration-500">
+
+<!-- Preloader -->
+<div id="loader" aria-hidden="true"><div class="loader-mark"></div></div>
+
+<!-- Scroll progress -->
+<div id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:bg-ink focus:text-white focus:px-4 focus:py-2 focus:rounded-full">Pular para o conteúdo</a>
+
+<!-- ==========================================================================
+     HEADER / NAVBAR
+     ========================================================================== -->
+<header id="siteHeader" class="fixed inset-x-0 top-0 z-50 transition-all duration-500">
+  <div class="container-lg flex items-center justify-between h-20">
+    <a href="#inicio" class="flex items-center gap-2.5 font-display font-bold text-lg text-ink dark:text-white" data-cursor-hover>
+      <span class="logo-chip">
+        <img src="img/optimized/logo.png" alt="DVF Tech" width="644" height="200" class="h-5 w-auto sm:h-6">
+      </span>
+      Tech
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-9" aria-label="Navegação principal">
+      <a href="#servicos" class="nav-link" data-cursor-hover>Serviços</a>
+      <a href="#planos" class="nav-link" data-cursor-hover>Planos</a>
+      <a href="#processo" class="nav-link" data-cursor-hover>Como funciona</a>
+      <a href="#portfolio" class="nav-link" data-cursor-hover>Portfólio</a>
+      <a href="#resultados" class="nav-link" data-cursor-hover>Resultados</a>
+      <a href="#contato" class="nav-link" data-cursor-hover>Contato</a>
+    </nav>
+
+    <div class="flex items-center gap-3">
+      <button id="themeToggle" type="button" aria-label="Alternar tema claro/escuro" class="flex h-10 w-10 items-center justify-center rounded-full border border-ink/10 dark:border-white/15 text-ink dark:text-white hover:border-brand/50 transition-colors" data-cursor-hover>
+        <svg id="iconSun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden dark:block"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg id="iconMoon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="block dark:hidden"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      </button>
+
+      <a href="https://wa.me/5521984243271?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener" class="btn-primary hidden md:inline-flex" data-cursor-hover>
+        Solicitar orçamento
+      </a>
+
+      <button id="navToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav" class="lg:hidden flex h-10 w-10 items-center justify-center rounded-full border border-ink/10 dark:border-white/15 text-ink dark:text-white">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path id="navIconPath" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobileNav" class="lg:hidden max-h-0 overflow-hidden transition-all duration-400 ease-out glass mx-4 rounded-3xl" aria-label="Navegação mobile">
+    <div class="flex flex-col gap-1 p-4">
+      <a href="#servicos" class="mobile-nav-link">Serviços</a>
+      <a href="#planos" class="mobile-nav-link">Planos</a>
+      <a href="#processo" class="mobile-nav-link">Como funciona</a>
+      <a href="#portfolio" class="mobile-nav-link">Portfólio</a>
+      <a href="#resultados" class="mobile-nav-link">Resultados</a>
+      <a href="#contato" class="mobile-nav-link">Contato</a>
+      <a href="https://wa.me/5521984243271?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener" class="btn-primary justify-center mt-2">Solicitar orçamento</a>
+    </div>
+  </nav>
+</header>
+
+<main id="conteudo">
+
+  <!-- ==========================================================================
+       HERO
+       ========================================================================== -->
+  <section id="inicio" class="relative overflow-hidden pt-40 pb-28 sm:pt-48 sm:pb-32 bg-mesh">
+    <div class="container-lg grid lg:grid-cols-2 gap-16 items-center">
+      <div class="reveal" data-reveal>
+        <p class="kicker mb-6">
+          <span class="h-1.5 w-1.5 rounded-full bg-brand"></span>
+          Desenvolvimento web sob medida
+        </p>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.08] tracking-tight text-ink dark:text-white">
+          Seu site deve <span class="text-brand">vender</span> enquanto você trabalha.
+        </h1>
+        <p class="mt-6 text-lg text-ink/60 dark:text-white/60 max-w-xl">
+          A DVF Tech desenvolve sites, landing pages e sistemas rápidos, modernos e preparados para transformar visitas em clientes. Muito mais que um cartão de visitas online.
+        </p>
+        <div class="mt-9 flex flex-wrap items-center gap-4">
+          <a href="https://wa.me/5521984243271?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener" class="btn-primary btn-lg" data-cursor-hover>
+            Solicitar orçamento
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#portfolio" class="btn-secondary btn-lg" data-cursor-hover>Ver projetos</a>
+        </div>
+
+        <div class="mt-12 flex items-center gap-6 text-sm text-ink/50 dark:text-white/45">
+          <span class="flex items-center gap-2"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Resposta em até 24h</span>
+          <span class="flex items-center gap-2"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6L9 17l-5-5"/></svg>Suporte contínuo</span>
+        </div>
+      </div>
+
+      <!-- Device mockup: laptop + phone both show real DVF Tech deliveries (Jhonatan Film, desktop and mobile) -->
+      <div class="relative reveal" data-reveal data-reveal-delay="120">
+        <div class="relative mx-auto max-w-lg" data-parallax="0.08">
+          <!-- Laptop -->
+          <div class="rounded-2xl border border-ink/10 dark:border-white/10 bg-white dark:bg-white/[0.04] shadow-2xl shadow-brand/10 p-3 animate-float">
+            <div class="flex items-center gap-1.5 px-2 pb-2">
+              <span class="h-2.5 w-2.5 rounded-full bg-ink/15 dark:bg-white/20"></span>
+              <span class="h-2.5 w-2.5 rounded-full bg-ink/15 dark:bg-white/20"></span>
+              <span class="h-2.5 w-2.5 rounded-full bg-ink/15 dark:bg-white/20"></span>
+            </div>
+            <div class="rounded-xl bg-surface dark:bg-white/[0.03] aspect-[16/10] overflow-hidden">
+              <img src="img/optimized/jhon-filmes.webp" alt="Site institucional da Jhonatan Film, um dos projetos entregues pela DVF Tech" width="1000" height="491" class="h-full w-full object-cover object-top">
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="absolute -bottom-10 -right-6 w-32 sm:w-36 rounded-[1.6rem] border border-ink/10 dark:border-white/10 bg-white dark:bg-white/[0.06] shadow-2xl shadow-brand/15 p-2 animate-float-delayed">
+            <div class="rounded-[1.2rem] bg-surface dark:bg-white/[0.04] aspect-[9/18.5] overflow-hidden">
+              <img src="img/optimized/celular-hero.webp" alt="Site institucional da Jhonatan Film em versão mobile" width="420" height="935" loading="lazy" class="h-full w-full object-cover object-top">
+            </div>
+          </div>
+
+          <div class="absolute -z-10 -top-10 -left-10 h-40 w-40 rounded-full bg-brand/20 blur-3xl"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       STATS / TRUST BAR — honest capability commitments, not fabricated clients
+       ========================================================================== -->
+  <section class="relative -mt-2 pb-4">
+    <div class="container-lg">
+      <div class="reveal glass rounded-3xl grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-10 px-8 py-10 sm:px-12" data-reveal>
+        <div class="text-center lg:text-left">
+          <p class="font-display text-3xl sm:text-4xl font-bold text-ink dark:text-white"><span data-counter="95" data-suffix="+">0</span></p>
+          <p class="mt-1 text-sm text-ink/55 dark:text-white/55">Pontuação Lighthouse alvo em cada projeto</p>
+        </div>
+        <div class="text-center lg:text-left">
+          <p class="font-display text-3xl sm:text-4xl font-bold text-ink dark:text-white"><span data-counter="24" data-suffix="h">0</span></p>
+          <p class="mt-1 text-sm text-ink/55 dark:text-white/55">Tempo de resposta ao seu orçamento</p>
+        </div>
+        <div class="text-center lg:text-left">
+          <p class="font-display text-3xl sm:text-4xl font-bold text-ink dark:text-white"><span data-counter="100" data-suffix="%">0</span></p>
+          <p class="mt-1 text-sm text-ink/55 dark:text-white/55">Sites mobile-first, do primeiro ao último pixel</p>
+        </div>
+        <div class="text-center lg:text-left">
+          <p class="font-display text-3xl sm:text-4xl font-bold text-ink dark:text-white"><span data-counter="7">0</span></p>
+          <p class="mt-1 text-sm text-ink/55 dark:text-white/55">Serviços especializados sob o mesmo teto</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MARQUEE — infinite horizontal strip of capabilities (no fabricated logos)
+       ========================================================================== -->
+  <section class="section-pad !py-14 overflow-hidden border-y border-ink/[0.05] dark:border-white/[0.06]">
+    <div class="marquee-track animate-marquee text-ink/35 dark:text-white/30 font-display font-semibold text-xl sm:text-2xl whitespace-nowrap">
+      <span class="flex items-center gap-6 pr-6">
+        <span>Sites institucionais</span><span class="text-brand">/</span>
+        <span>Landing pages de alta conversão</span><span class="text-brand">/</span>
+        <span>Sistemas web sob medida</span><span class="text-brand">/</span>
+        <span>Lojas virtuais</span><span class="text-brand">/</span>
+        <span>Automações</span><span class="text-brand">/</span>
+        <span>Manutenção contínua</span><span class="text-brand">/</span>
+        <span>Hospedagem gerenciada</span><span class="text-brand">/</span>
+      </span>
+      <span class="flex items-center gap-6 pr-6" aria-hidden="true">
+        <span>Sites institucionais</span><span class="text-brand">/</span>
+        <span>Landing pages de alta conversão</span><span class="text-brand">/</span>
+        <span>Sistemas web sob medida</span><span class="text-brand">/</span>
+        <span>Lojas virtuais</span><span class="text-brand">/</span>
+        <span>Automações</span><span class="text-brand">/</span>
+        <span>Manutenção contínua</span><span class="text-brand">/</span>
+        <span>Hospedagem gerenciada</span><span class="text-brand">/</span>
+      </span>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROBLEMAS
+       ========================================================================== -->
+  <section class="section-pad">
+    <div class="container-lg">
+      <div class="max-w-2xl mx-auto text-center reveal" data-reveal>
+        <h2 class="text-3xl sm:text-4xl font-bold text-ink dark:text-white">Seu site atual está te custando clientes?</h2>
+        <p class="mt-4 text-ink/60 dark:text-white/60">Se qualquer um destes pontos parece familiar, sua empresa está perdendo oportunidades todos os dias.</p>
+      </div>
+
+      <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+        <div class="reveal card p-6 text-center" data-reveal>
+          <div class="mx-auto mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-ink/[0.05] dark:bg-white/10 text-ink/70 dark:text-white/70"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+          <p class="font-semibold text-ink dark:text-white">Seu site é lento</p>
+        </div>
+        <div class="reveal card p-6 text-center" data-reveal data-reveal-delay="60">
+          <div class="mx-auto mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-ink/[0.05] dark:bg-white/10 text-ink/70 dark:text-white/70"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+          <p class="font-semibold text-ink dark:text-white">Não aparece no Google</p>
+        </div>
+        <div class="reveal card p-6 text-center" data-reveal data-reveal-delay="120">
+          <div class="mx-auto mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-ink/[0.05] dark:bg-white/10 text-ink/70 dark:text-white/70"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+          <p class="font-semibold text-ink dark:text-white">Não gera clientes</p>
+        </div>
+        <div class="reveal card p-6 text-center" data-reveal data-reveal-delay="180">
+          <div class="mx-auto mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-ink/[0.05] dark:bg-white/10 text-ink/70 dark:text-white/70"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+          <p class="font-semibold text-ink dark:text-white">Parece amador</p>
+        </div>
+        <div class="reveal card p-6 text-center" data-reveal data-reveal-delay="240">
+          <div class="mx-auto mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-ink/[0.05] dark:bg-white/10 text-ink/70 dark:text-white/70"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
+          <p class="font-semibold text-ink dark:text-white">Não funciona no celular</p>
+        </div>
+      </div>
+
+      <div class="mt-12 reveal" data-reveal>
+        <div class="rounded-3xl bg-ink dark:bg-white/[0.05] dark:border dark:border-white/10 px-8 py-10 text-center">
+          <p class="text-2xl sm:text-3xl font-display font-bold text-white">Nós resolvemos <span class="text-brand-300">tudo isso.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SERVIÇOS
+       ========================================================================== -->
+  <section id="servicos" class="section-pad bg-surface dark:bg-white/[0.02]">
+    <div class="container-lg">
+      <div class="max-w-2xl mx-auto text-center reveal" data-reveal>
+        <h2 class="text-3xl sm:text-4xl font-bold text-ink dark:text-white">Soluções completas para sua presença digital.</h2>
+        <p class="mt-4 text-ink/60 dark:text-white/60">Do primeiro clique até o suporte contínuo, tudo sob o mesmo teto.</p>
+      </div>
+    </div>
+
+    <div class="relative mt-14 reveal" data-reveal data-reveal-delay="80">
+      <div id="servicesTrack" class="carousel-track flex gap-6 overflow-x-auto snap-x snap-mandatory px-6 sm:px-10 lg:px-[8vw]">
+        <article class="service-card card snap-center shrink-0 w-[78vw] sm:w-[320px] p-8" data-cursor-hover>
+          <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand/10 text-brand mb-6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 20h8"/></svg></div>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-2">Criação de Sites</h3>
+          <p class="text-ink/60 dark:text-white/55 text-sm leading-relaxed">Sites institucionais rápidos, modernos e otimizados para transformar visitantes em clientes.</p>
+        </article>
+
+        <article class="service-card card snap-center shrink-0 w-[78vw] sm:w-[320px] p-8" data-cursor-hover>
+          <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand/10 text-brand mb-6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h5M9 17h6"/></svg></div>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-2">Landing Pages</h3>
+          <p class="text-ink/60 dark:text-white/55 text-sm leading-relaxed">Páginas focadas em uma única conversão: campanhas, lançamentos e captação de leads.</p>
+        </article>
+
+        <article class="service-card card snap-center shrink-0 w-[78vw] sm:w-[320px] p-8" data-cursor-hover>
+          <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand/10 text-brand mb-6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-2">Sistemas Web</h3>
+          <p class="text-ink/60 dark:text-white/55 text-sm leading-relaxed">Plataformas sob medida para organizar processos internos e atender seus clientes melhor.</p>
+        </article>
+
+        <article class="service-card card snap-center shrink-0 w-[78vw] sm:w-[320px] p-8" data-cursor-hover>
+          <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand/10 text-brand mb-6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18l-1.5 10.5a2 2 0 0 1-2 1.5H6.5a2 2 0 0 1-2-1.5L3 6z"/><path d="M8 6V4a4 4 0 0 1 8 0v2"/></svg></div>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-2">Lojas Virtuais</h3>
+          <p class="text-ink/60 dark:text-white/55 text-sm leading-relaxed">E-commerces completos, do catálogo ao checkout, prontos para vender todos os dias.</p>
+        </article>
+
+        <article class="service-card card snap-center shrink-0 w-[78vw] sm:w-[320px] p-8" data-cursor-hover>
+          <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand/10 text-brand mb-6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></div>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-2">Automações</h3>
+          <p class="text-ink/60 dark:text-white/55 text-sm leading-relaxed">Atendimento, follow-up e tarefas repetitivas rodando sozinhas, sem depender de você.</p>
+        </article>
+
+        <article class="service-card card snap-center shrink-0 w-[78vw] sm:w-[320px] p-8" data-cursor-hover>
+          <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand/10 text-brand mb-6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-2">Manutenção de Sites</h3>
+          <p class="text-ink/60 dark:text-white/55 text-sm leading-relaxed">Atualizações, correções e melhorias contínuas para o seu site nunca ficar parado no tempo.</p>
+        </article>
+
+        <article class="service-card card snap-center shrink-0 w-[78vw] sm:w-[320px] p-8" data-cursor-hover>
+          <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand/10 text-brand mb-6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg></div>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-2">Hospedagem</h3>
+          <p class="text-ink/60 dark:text-white/55 text-sm leading-relaxed">Servidores rápidos e monitorados, para o seu site ficar no ar sem dor de cabeça técnica.</p>
+        </article>
+      </div>
+
+      <button id="servicesPrev" type="button" aria-label="Serviço anterior" class="carousel-arrow left-2 sm:left-4 lg:left-6" data-cursor-hover>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button id="servicesNext" type="button" aria-label="Próximo serviço" class="carousel-arrow right-2 sm:right-4 lg:right-6" data-cursor-hover>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+
+    <div class="mt-8 flex justify-center">
+      <div class="services-dots flex gap-2" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ALUGUEL DE SITE — planos básico / intermediário / avançado
+       ========================================================================== -->
+  <section id="planos" class="section-pad">
+    <div class="container-lg">
+      <div class="max-w-2xl mx-auto text-center reveal" data-reveal>
+        <h2 class="text-3xl sm:text-4xl font-bold text-ink dark:text-white">Não quer desenvolver do zero? Alugue um site pronto.</h2>
+        <p class="mt-4 text-ink/60 dark:text-white/60">Sem investimento inicial alto: hospedagem, domínio e manutenção inclusos em uma mensalidade fixa.</p>
+      </div>
+
+      <div class="mt-14 grid lg:grid-cols-3 gap-6 lg:gap-8 items-start">
+        <div class="reveal card p-8 flex flex-col" data-reveal data-cursor-hover>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-1">Básico</h3>
+          <p class="text-sm text-ink/55 dark:text-white/55 mb-6">Para quem está começando e precisa sair do papel.</p>
+          <p class="mb-6 flex items-end gap-1"><span class="font-display text-4xl font-bold text-ink dark:text-white">R$ 47,90</span><span class="text-ink/50 dark:text-white/50 text-sm mb-1">/mês</span></p>
+          <ul class="space-y-3 text-sm text-ink/70 dark:text-white/65 mb-8 flex-1">
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Site de 1 página</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Não inclui domínio</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>1 alteração por mês.</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Suporte por WhatsApp</li>
+          </ul>
+          <a href="https://wa.me/5521984243271?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20B%C3%A1sico%20de%20aluguel%20de%20site%20(R%24%2047%2C90%2Fm%C3%AAs)." target="_blank" rel="noopener" class="btn-secondary justify-center w-full" data-cursor-hover>Quero esse plano</a>
+        </div>
+
+        <div class="reveal card p-8 flex flex-col relative border-2 border-brand lg:-translate-y-3" data-reveal data-reveal-delay="60" data-cursor-hover>
+          <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-brand px-4 py-1.5 text-xs font-semibold text-white">Mais popular</span>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-1">Intermediário</h3>
+          <p class="text-sm text-ink/55 dark:text-white/55 mb-6">O equilíbrio ideal entre presença completa e custo baixo.</p>
+          <p class="mb-6 flex items-end gap-1"><span class="font-display text-4xl font-bold text-ink dark:text-white">R$ 89,90</span><span class="text-ink/50 dark:text-white/50 text-sm mb-1">/mês</span></p>
+          <ul class="space-y-3 text-sm text-ink/70 dark:text-white/65 mb-8 flex-1">
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Site institucional de até 5 páginas</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Hospedagem, domínio e SSL inclusos</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Atualizações de conteúdo mensais</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Suporte prioritário por WhatsApp</li>
+          </ul>
+          <a href="https://wa.me/5521984243271?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Intermedi%C3%A1rio%20de%20aluguel%20de%20site%20(R%24%2089%2C90%2Fm%C3%AAs)." target="_blank" rel="noopener" class="btn-primary justify-center w-full" data-cursor-hover>Quero esse plano</a>
+        </div>
+
+        <div class="reveal card p-8 flex flex-col" data-reveal data-reveal-delay="120" data-cursor-hover>
+          <h3 class="text-lg font-semibold text-ink dark:text-white mb-1">Avançado</h3>
+          <p class="text-sm text-ink/55 dark:text-white/55 mb-6">Presença completa, com automação e prioridade máxima.</p>
+          <p class="mb-6 flex items-end gap-1"><span class="font-display text-4xl font-bold text-ink dark:text-white">R$ 129,90</span><span class="text-ink/50 dark:text-white/50 text-sm mb-1">/mês</span></p>
+          <ul class="space-y-3 text-sm text-ink/70 dark:text-white/65 mb-8 flex-1">
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Site completo</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Hospedagem premium com backup automático</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>SEO técnico incluso</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Automações de atendimento inclusas</li>
+            <li class="flex items-start gap-2.5"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="text-brand shrink-0 mt-0.5"><path d="M20 6L9 17l-5-5"/></svg>Relatórios mensais de acessos.</li>
+          </ul>
+          <a href="https://wa.me/5521984243271?text=Ol%C3%A1!%20Tenho%20interesse%20no%20plano%20Avan%C3%A7ado%20de%20aluguel%20de%20site%20(R%24%20129%2C90%2Fm%C3%AAs)." target="_blank" rel="noopener" class="btn-secondary justify-center w-full" data-cursor-hover>Quero esse plano</a>
+        </div>
+      </div>
+
+      <p class="mt-8 text-center text-xs text-ink/40 dark:text-white/40">Planos sujeitos a análise de escopo — fale com a gente para confirmar o que cabe no seu projeto.</p>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       COMO FUNCIONA — timeline
+       ========================================================================== -->
+  <section id="processo" class="section-pad">
+    <div class="container-lg">
+      <div class="max-w-2xl mx-auto text-center reveal" data-reveal>
+        <h2 class="text-3xl sm:text-4xl font-bold text-ink dark:text-white">Como funciona, do briefing à publicação.</h2>
+        <p class="mt-4 text-ink/60 dark:text-white/60">Um processo claro, com previsibilidade em cada etapa.</p>
+      </div>
+
+      <ol class="mt-16 relative max-w-2xl mx-auto">
+        <div class="absolute left-[15px] sm:left-1/2 top-2 bottom-2 w-px timeline-line sm:-translate-x-1/2" aria-hidden="true"></div>
+
+        <li class="relative pl-10 sm:pl-0 sm:grid sm:grid-cols-2 sm:gap-10 pb-12 reveal" data-reveal>
+          <span class="absolute left-0 sm:left-1/2 top-0 sm:-translate-x-1/2 flex h-8 w-8 items-center justify-center rounded-full bg-brand text-white text-xs font-bold ring-4 ring-white dark:ring-ink">1</span>
+          <div class="sm:text-right sm:pr-4"><h3 class="font-semibold text-ink dark:text-white">Briefing</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Entendemos seu negócio, objetivos e o que seus clientes precisam ver.</p></div>
+          <div class="hidden sm:block"></div>
+        </li>
+        <li class="relative pl-10 sm:pl-0 sm:grid sm:grid-cols-2 sm:gap-10 pb-12 reveal" data-reveal data-reveal-delay="60">
+          <div class="hidden sm:block"></div>
+          <span class="absolute left-0 sm:left-1/2 top-0 sm:-translate-x-1/2 flex h-8 w-8 items-center justify-center rounded-full bg-brand text-white text-xs font-bold ring-4 ring-white dark:ring-ink">2</span>
+          <div class="sm:pl-4"><h3 class="font-semibold text-ink dark:text-white">Planejamento</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Estrutura de páginas, jornada do usuário e prazos definidos.</p></div>
+        </li>
+        <li class="relative pl-10 sm:pl-0 sm:grid sm:grid-cols-2 sm:gap-10 pb-12 reveal" data-reveal data-reveal-delay="60">
+          <span class="absolute left-0 sm:left-1/2 top-0 sm:-translate-x-1/2 flex h-8 w-8 items-center justify-center rounded-full bg-brand text-white text-xs font-bold ring-4 ring-white dark:ring-ink">3</span>
+          <div class="sm:text-right sm:pr-4"><h3 class="font-semibold text-ink dark:text-white">Design</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Identidade visual premium, alinhada à sua marca e ao seu público.</p></div>
+          <div class="hidden sm:block"></div>
+        </li>
+        <li class="relative pl-10 sm:pl-0 sm:grid sm:grid-cols-2 sm:gap-10 pb-12 reveal" data-reveal data-reveal-delay="60">
+          <div class="hidden sm:block"></div>
+          <span class="absolute left-0 sm:left-1/2 top-0 sm:-translate-x-1/2 flex h-8 w-8 items-center justify-center rounded-full bg-brand text-white text-xs font-bold ring-4 ring-white dark:ring-ink">4</span>
+          <div class="sm:pl-4"><h3 class="font-semibold text-ink dark:text-white">Desenvolvimento</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Código rápido e limpo, pronto para SEO e para crescer com você.</p></div>
+        </li>
+        <li class="relative pl-10 sm:pl-0 sm:grid sm:grid-cols-2 sm:gap-10 pb-12 reveal" data-reveal data-reveal-delay="60">
+          <span class="absolute left-0 sm:left-1/2 top-0 sm:-translate-x-1/2 flex h-8 w-8 items-center justify-center rounded-full bg-brand text-white text-xs font-bold ring-4 ring-white dark:ring-ink">5</span>
+          <div class="sm:text-right sm:pr-4"><h3 class="font-semibold text-ink dark:text-white">Aprovação</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Você revisa tudo antes de qualquer coisa ir ao ar.</p></div>
+          <div class="hidden sm:block"></div>
+        </li>
+        <li class="relative pl-10 sm:pl-0 sm:grid sm:grid-cols-2 sm:gap-10 pb-12 reveal" data-reveal data-reveal-delay="60">
+          <div class="hidden sm:block"></div>
+          <span class="absolute left-0 sm:left-1/2 top-0 sm:-translate-x-1/2 flex h-8 w-8 items-center justify-center rounded-full bg-brand text-white text-xs font-bold ring-4 ring-white dark:ring-ink">6</span>
+          <div class="sm:pl-4"><h3 class="font-semibold text-ink dark:text-white">Publicação</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Seu site no ar, hospedado e monitorado.</p></div>
+        </li>
+        <li class="relative pl-10 sm:pl-0 sm:grid sm:grid-cols-2 sm:gap-10 reveal" data-reveal data-reveal-delay="60">
+          <span class="absolute left-0 sm:left-1/2 top-0 sm:-translate-x-1/2 flex h-8 w-8 items-center justify-center rounded-full bg-brand text-white text-xs font-bold ring-4 ring-white dark:ring-ink">7</span>
+          <div class="sm:text-right sm:pr-4"><h3 class="font-semibold text-ink dark:text-white">Suporte</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Acompanhamento contínuo depois da entrega. Não desaparecemos.</p></div>
+          <div class="hidden sm:block"></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       RESULTADOS
+       ========================================================================== -->
+  <section id="resultados" class="section-pad bg-surface dark:bg-white/[0.02]">
+    <div class="container-lg">
+      <div class="max-w-2xl mx-auto text-center reveal" data-reveal>
+        <h2 class="text-3xl sm:text-4xl font-bold text-ink dark:text-white">O que você ganha ao trabalhar com a DVF Tech.</h2>
+      </div>
+    </div>
+
+    <div class="relative mt-14 reveal" data-reveal data-reveal-delay="80">
+      <div id="resultsTrack" class="carousel-track flex gap-6 overflow-x-auto snap-x snap-mandatory px-6 sm:px-10 lg:px-[8vw]">
+        <div class="results-card card snap-center shrink-0 w-[80vw] sm:w-[360px] p-7 flex items-start gap-4" data-cursor-hover>
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M21 7v6h-6"/></svg></div>
+          <div><h3 class="font-semibold text-ink dark:text-white">Conversões</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Páginas desenhadas para transformar visitas em pedidos de orçamento.</p></div>
+        </div>
+        <div class="results-card card snap-center shrink-0 w-[80vw] sm:w-[360px] p-7 flex items-start gap-4" data-cursor-hover>
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></div>
+          <div><h3 class="font-semibold text-ink dark:text-white">Velocidade</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Carregamento rápido em qualquer conexão, sem visitante perdido na espera.</p></div>
+        </div>
+        <div class="results-card card snap-center shrink-0 w-[80vw] sm:w-[360px] p-7 flex items-start gap-4" data-cursor-hover>
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></div>
+          <div><h3 class="font-semibold text-ink dark:text-white">Autoridade</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Um visual premium que faz sua empresa parecer tão séria quanto ela é.</p></div>
+        </div>
+        <div class="results-card card snap-center shrink-0 w-[80vw] sm:w-[360px] p-7 flex items-start gap-4" data-cursor-hover>
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></div>
+          <div><h3 class="font-semibold text-ink dark:text-white">Credibilidade</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Presença online consistente, do primeiro clique ao pós-venda.</p></div>
+        </div>
+        <div class="results-card card snap-center shrink-0 w-[80vw] sm:w-[360px] p-7 flex items-start gap-4" data-cursor-hover>
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19c0-3.3 3-5.5 6.5-5.5s6.5 2.2 6.5 5.5"/><circle cx="17.5" cy="8.5" r="2.4"/><path d="M15.5 13.6c2.7.3 4.9 2.2 4.9 5"/></svg></div>
+          <div><h3 class="font-semibold text-ink dark:text-white">Mais clientes</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Mais visitantes chegando prontos para fechar negócio com você.</p></div>
+        </div>
+        <div class="results-card card snap-center shrink-0 w-[80vw] sm:w-[360px] p-7 flex items-start gap-4" data-cursor-hover>
+          <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="0.6" fill="currentColor"/></svg></div>
+          <div><h3 class="font-semibold text-ink dark:text-white">Melhor posicionamento</h3><p class="text-sm text-ink/55 dark:text-white/55 mt-1">Estrutura técnica pensada para o Google encontrar e recomendar você.</p></div>
+        </div>
+      </div>
+
+      <button id="resultsPrev" type="button" aria-label="Resultado anterior" class="carousel-arrow left-2 sm:left-4 lg:left-6" data-cursor-hover>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button id="resultsNext" type="button" aria-label="Próximo resultado" class="carousel-arrow right-2 sm:right-4 lg:right-6" data-cursor-hover>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+
+    <div class="mt-8 flex justify-center">
+      <div class="results-dots flex gap-2" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PORTFÓLIO — carrossel travado no scroll (pin) dos projetos reais
+       ========================================================================== -->
+  <section id="portfolio" class="relative">
+    <div class="pt-24 sm:pt-28 lg:pt-32">
+      <div class="container-lg">
+        <div class="max-w-2xl mx-auto text-center reveal" data-reveal>
+          <h2 class="text-3xl sm:text-4xl font-bold text-ink dark:text-white">Projetos que já colocamos no ar.</h2>
+          <p class="mt-4 text-ink/60 dark:text-white/60">Alguns dos sites que a DVF Tech já entregou, no ar e gerando resultado para clientes reais. Role para conhecer cada um.</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="portfolioStage" class="relative mt-14 pb-20 lg:pb-0 lg:mt-0 lg:h-[92vh] lg:flex lg:items-center lg:overflow-hidden">
+      <div id="portfolioTrack" class="carousel-track flex gap-6 sm:gap-8 overflow-x-auto snap-x snap-mandatory px-6 sm:px-10 lg:px-[8vw]">
+        <article class="portfolio-card carousel-card card snap-center shrink-0 w-[80vw] sm:w-[420px] lg:w-[460px] overflow-hidden" data-cursor-hover>
+          <div class="aspect-[2/1] bg-surface dark:bg-white/[0.03] overflow-hidden">
+            <img src="img/optimized/jhon-filmes.webp" alt="Site institucional da Jhonatan Film" width="1000" height="491" loading="lazy" class="h-full w-full object-cover object-top">
+          </div>
+          <div class="p-6"><p class="text-xs font-semibold uppercase tracking-wide text-brand mb-1">Vidros &amp; Envelopamento</p><h3 class="font-semibold text-ink dark:text-white">Jhonatan Film</h3></div>
+        </article>
+
+        <article class="portfolio-card carousel-card card snap-center shrink-0 w-[80vw] sm:w-[420px] lg:w-[460px] overflow-hidden" data-cursor-hover>
+          <div class="aspect-[2/1] bg-surface dark:bg-white/[0.03] overflow-hidden">
+            <img src="img/optimized/maciel.webp" alt="Site institucional do Maciel Tattoo" width="1000" height="486" loading="lazy" class="h-full w-full object-cover object-top">
+          </div>
+          <div class="p-6"><p class="text-xs font-semibold uppercase tracking-wide text-brand mb-1">Estúdio de Tatuagem</p><h3 class="font-semibold text-ink dark:text-white">Maciel Tattoo</h3></div>
+        </article>
+
+        <article class="portfolio-card carousel-card card snap-center shrink-0 w-[80vw] sm:w-[420px] lg:w-[460px] overflow-hidden" data-cursor-hover>
+          <div class="aspect-[2/1] bg-surface dark:bg-white/[0.03] overflow-hidden">
+            <img src="img/optimized/maurity.webp" alt="Site institucional do artista Gabriel Maurity" width="1000" height="490" loading="lazy" class="h-full w-full object-cover object-top">
+          </div>
+          <div class="p-6"><p class="text-xs font-semibold uppercase tracking-wide text-brand mb-1">Artista Sertanejo</p><h3 class="font-semibold text-ink dark:text-white">Gabriel Maurity</h3></div>
+        </article>
+
+        <article class="portfolio-card carousel-card card snap-center shrink-0 w-[80vw] sm:w-[420px] lg:w-[460px] overflow-hidden" data-cursor-hover>
+          <div class="aspect-[2/1] bg-surface dark:bg-white/[0.03] overflow-hidden">
+            <img src="img/optimized/vila-tattoo.webp" alt="Site institucional do Vila Tattoo" width="1000" height="489" loading="lazy" class="h-full w-full object-cover object-top">
+          </div>
+          <div class="p-6"><p class="text-xs font-semibold uppercase tracking-wide text-brand mb-1">Estúdio de Tatuagem</p><h3 class="font-semibold text-ink dark:text-white">Vila Tattoo</h3></div>
+        </article>
+
+        <article class="portfolio-card carousel-card card snap-center shrink-0 w-[80vw] sm:w-[420px] lg:w-[460px] overflow-hidden" data-cursor-hover>
+          <div class="aspect-[2/1] bg-surface dark:bg-white/[0.03] overflow-hidden">
+            <img src="img/optimized/vt-barber.webp" alt="Site institucional da VT Barbershop" width="1000" height="483" loading="lazy" class="h-full w-full object-cover object-top">
+          </div>
+          <div class="p-6"><p class="text-xs font-semibold uppercase tracking-wide text-brand mb-1">Barbearia Premium</p><h3 class="font-semibold text-ink dark:text-white">VT Barbershop</h3></div>
+        </article>
+
+        <article class="portfolio-card carousel-card card snap-center shrink-0 w-[80vw] sm:w-[420px] lg:w-[460px] flex flex-col items-center justify-center text-center gap-4 p-8 bg-brand" data-cursor-hover>
+          <p class="font-display text-xl font-bold text-white">O próximo projeto pode ser o seu.</p>
+          <a href="https://wa.me/5521984243271?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener" class="btn bg-white text-brand px-6 py-3 hover:bg-white/90">Solicitar orçamento</a>
+        </article>
+      </div>
+
+      <button id="portfolioPrev" type="button" aria-label="Projeto anterior" class="carousel-arrow left-2 sm:left-4 lg:left-6" data-cursor-hover>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button id="portfolioNext" type="button" aria-label="Próximo projeto" class="carousel-arrow right-2 sm:right-4 lg:right-6" data-cursor-hover>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+
+      <div class="hidden lg:flex flex-col items-center gap-3 absolute bottom-8 left-1/2 -translate-x-1/2">
+        <div class="portfolio-dots flex gap-2" aria-hidden="true"></div>
+        <span class="text-xs font-semibold uppercase tracking-wide text-ink/35 dark:text-white/35">role para navegar</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CTA FINAL
+       ========================================================================== -->
+  <section id="contato" class="section-pad relative overflow-hidden bg-ink">
+    <div class="absolute inset-0 bg-mesh opacity-80" aria-hidden="true"></div>
+    <div class="container-lg relative text-center">
+      <h2 class="reveal font-display text-3xl sm:text-4xl lg:text-5xl font-bold text-white max-w-3xl mx-auto leading-tight" data-reveal>
+        Seu próximo cliente pode estar procurando sua empresa neste exato momento.
+      </h2>
+      <p class="reveal mt-6 text-white/55 max-w-xl mx-auto" data-reveal data-reveal-delay="60">
+        Enquanto seu site não vende por você, alguém está fechando negócio com o concorrente.
+      </p>
+      <div class="reveal mt-10" data-reveal data-reveal-delay="120">
+        <a href="https://wa.me/5521984243271?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener" class="btn-primary btn-lg" data-cursor-hover>
+          Solicitar orçamento agora
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==========================================================================
+     FOOTER
+     ========================================================================== -->
+<footer class="bg-ink text-white/70 pt-16 pb-8">
+  <div class="container-lg">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+      <div>
+        <a href="#inicio" class="flex items-center gap-2.5 font-display font-bold text-lg text-white">
+          <span class="logo-chip-on-dark">
+            <img src="img/optimized/logo.png" alt="DVF Tech" width="644" height="200" class="h-5 w-auto sm:h-6">
+          </span>
+          Tech
+        </a>
+        <p class="mt-4 text-sm text-white/45 max-w-xs">Sites, sistemas e automações construídos para vender por você, todos os dias, o dia inteiro.</p>
+      </div>
+
+      <div>
+        <p class="text-sm font-semibold text-white mb-4">Links rápidos</p>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#servicos" class="footer-link">Serviços</a></li>
+          <li><a href="#planos" class="footer-link">Planos</a></li>
+          <li><a href="#processo" class="footer-link">Como funciona</a></li>
+          <li><a href="#portfolio" class="footer-link">Portfólio</a></li>
+          <li><a href="#resultados" class="footer-link">Resultados</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="text-sm font-semibold text-white mb-4">Serviços</p>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="#servicos" class="footer-link">Criação de Sites</a></li>
+          <li><a href="#servicos" class="footer-link">Landing Pages</a></li>
+          <li><a href="#servicos" class="footer-link">Sistemas Web</a></li>
+          <li><a href="#servicos" class="footer-link">Lojas Virtuais</a></li>
+          <li><a href="#servicos" class="footer-link">Automações</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="text-sm font-semibold text-white mb-4">Contato</p>
+        <ul class="space-y-2.5 text-sm">
+          <li><a href="https://wa.me/5521984243271" target="_blank" rel="noopener" class="footer-link">WhatsApp: (21) 98424-3271</a></li>
+          <li><a href="mailto:dvftech2@gmail.com" class="footer-link">dvftech2@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/40">
+      <p>© <span id="year"></span> DVF Tech. Todos os direitos reservados.</p>
+      <div class="flex items-center gap-6">
+        <a href="privacidade.html" class="hover:text-white/70 transition-colors">Política de Privacidade</a>
+        <a href="termos.html" class="hover:text-white/70 transition-colors">Termos de Uso</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating actions -->
+<a href="https://wa.me/5521984243271?text=Ol%C3%A1!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener" aria-label="Falar no WhatsApp" id="whatsappFloat" class="fixed bottom-6 right-6 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-brand text-white shadow-glow hover:scale-105 active:scale-95 transition-transform" data-cursor-hover>
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.7.44 3.35 1.28 4.8L2 22l5.4-1.42a9.9 9.9 0 0 0 4.64 1.18h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.13-2.9-7C17.17 3.03 14.69 2 12.04 2zm0 18.06h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.11.82.83-3.03-.2-.31a8.15 8.15 0 0 1-1.26-4.31c0-4.51 3.68-8.19 8.2-8.19 2.19 0 4.24.85 5.79 2.4a8.13 8.13 0 0 1 2.4 5.8c0 4.51-3.68 8.14-8.16 8.14zm4.48-6.13c-.25-.12-1.45-.71-1.67-.8-.22-.08-.39-.12-.55.13-.16.25-.63.8-.78.96-.14.16-.29.18-.53.06-.25-.12-1.04-.38-1.98-1.22-.73-.65-1.23-1.45-1.37-1.7-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.86.84-.86 2.04 0 1.2.88 2.36 1 2.52.12.16 1.73 2.64 4.2 3.7.59.25 1.05.4 1.4.52.59.19 1.13.16 1.55.1.47-.07 1.45-.59 1.66-1.16.2-.57.2-1.06.14-1.16-.06-.11-.22-.17-.47-.29z"/></svg>
+</a>
+
+<button id="backToTop" type="button" aria-label="Voltar ao topo" class="fixed bottom-6 left-6 z-40 flex h-12 w-12 items-center justify-center rounded-full glass text-ink dark:text-white opacity-0 pointer-events-none translate-y-3 transition-all duration-300" data-cursor-hover>
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

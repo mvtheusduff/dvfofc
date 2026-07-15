@@ -1,0 +1,299 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+  html {
+    scroll-behavior: auto; /* Lenis owns smooth scrolling */
+  }
+  body {
+    @apply bg-white text-ink font-sans antialiased;
+    -webkit-font-smoothing: antialiased;
+  }
+  html.dark body {
+    @apply bg-ink text-white;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    @apply bg-brand/20;
+  }
+}
+
+@layer components {
+  .container-lg {
+    @apply mx-auto max-w-container px-6 sm:px-8 lg:px-10;
+  }
+
+  .glass {
+    @apply bg-white/70 backdrop-blur-xl border border-white/60 shadow-card;
+  }
+  html.dark .glass {
+    @apply bg-white/[0.04] border-white/10 shadow-card-dark;
+  }
+
+  .btn {
+    @apply relative inline-flex items-center justify-center gap-2 rounded-full font-semibold
+           transition-all duration-300 ease-out select-none;
+  }
+  .btn-primary {
+    @apply btn bg-brand text-white px-7 py-3.5 shadow-glow hover:-translate-y-0.5 hover:bg-brand-600
+           active:translate-y-0;
+  }
+  .btn-secondary {
+    @apply btn bg-transparent text-ink px-7 py-3.5 border border-ink/15
+           hover:border-ink/40 hover:bg-ink/[0.03] active:translate-y-0;
+  }
+  html.dark .btn-secondary {
+    @apply text-white border-white/20 hover:border-white/40 hover:bg-white/5;
+  }
+  .btn-lg {
+    @apply px-9 py-[18px] text-base sm:text-lg;
+  }
+
+  .nav-link {
+    @apply relative text-sm font-medium text-ink/65 transition-colors hover:text-ink;
+  }
+  html.dark .nav-link {
+    @apply text-white/65 hover:text-white;
+  }
+  .nav-link::after {
+    content: "";
+    @apply absolute -bottom-1 left-0 h-px w-0 bg-brand transition-all duration-300;
+  }
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+
+  .mobile-nav-link {
+    @apply rounded-xl px-3 py-3 text-sm font-medium text-ink transition-colors hover:bg-ink/5;
+  }
+  html.dark .mobile-nav-link {
+    @apply text-white hover:bg-white/5;
+  }
+
+  .footer-link {
+    @apply text-white/55 transition-colors hover:text-white;
+  }
+
+  .logo-chip {
+    @apply flex items-center;
+  }
+  .logo-chip-on-dark {
+    @apply flex items-center;
+  }
+
+  .kicker {
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-brand;
+  }
+
+  .card {
+    @apply rounded-3xl border border-ink/[0.06] bg-white shadow-card transition-all duration-300;
+  }
+  html.dark .card {
+    @apply border-white/[0.08] bg-white/[0.03] shadow-card-dark;
+  }
+
+  /* Shared carousel engine (Portfolio / Serviços / Resultados). Card
+     transform/opacity are driven every scroll tick (by GSAP scrub on the
+     pinned portfolio, by a plain scroll or arrow-click listener elsewhere).
+     A short, property-scoped transition smooths that without fighting
+     GSAP's own scrub easing the way `.card`'s transition-all would. */
+  .carousel-card,
+  .portfolio-card {
+    transition: transform 0.15s ease-out, opacity 0.15s ease-out;
+    transform-origin: center;
+  }
+  .carousel-track {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .carousel-track::-webkit-scrollbar {
+    display: none;
+  }
+  .dot {
+    @apply h-2 w-2 rounded-full bg-ink/15 transition-all duration-300;
+  }
+  html.dark .dot {
+    @apply bg-white/20;
+  }
+  .dot.is-active {
+    @apply w-6 bg-brand;
+  }
+
+  .carousel-arrow {
+    @apply absolute top-1/2 z-10 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full
+           border border-ink/[0.06] bg-white text-ink shadow-card transition-all duration-300
+           hover:border-brand hover:bg-brand hover:text-white disabled:pointer-events-none disabled:opacity-0;
+  }
+  html.dark .carousel-arrow {
+    @apply border-white/10 bg-white/10 text-white shadow-card-dark hover:border-brand hover:bg-brand;
+  }
+
+  /* Reveal-on-scroll: visible by default in CSS. main.js opts elements into a
+     hidden starting state only when JS + GSAP are actually available, so the
+     animation enhances an already-visible page rather than gating content. */
+  .reveal {
+    will-change: transform, opacity;
+  }
+
+  .section-pad {
+    @apply py-24 sm:py-28 lg:py-32;
+  }
+}
+
+@layer utilities {
+  .bg-mesh {
+    background-image:
+      radial-gradient(60% 50% at 15% 10%, rgba(37, 99, 235, 0.14), transparent 60%),
+      radial-gradient(50% 40% at 85% 25%, rgba(37, 99, 235, 0.10), transparent 60%),
+      radial-gradient(70% 60% at 50% 100%, rgba(37, 99, 235, 0.08), transparent 60%);
+  }
+  html.dark .bg-mesh {
+    background-image:
+      radial-gradient(60% 50% at 15% 10%, rgba(37, 99, 235, 0.22), transparent 60%),
+      radial-gradient(50% 40% at 85% 25%, rgba(37, 99, 235, 0.16), transparent 60%),
+      radial-gradient(70% 60% at 50% 100%, rgba(37, 99, 235, 0.12), transparent 60%);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* ==========================================================================
+   Custom cursor — only ever activated by JS on fine-pointer devices.
+   Default OS cursor stays untouched until then, so nothing breaks if this
+   fails, and touch devices never see it.
+   ========================================================================== */
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  border-radius: 9999px;
+  opacity: 0;
+  transition: opacity 0.25s ease, transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+.cursor-dot {
+  width: 7px;
+  height: 7px;
+  background: #2563eb;
+  transform: translate(-50%, -50%) scale(1);
+}
+.cursor-ring {
+  width: 34px;
+  height: 34px;
+  border: 1.5px solid rgba(37, 99, 235, 0.45);
+  transform: translate(-50%, -50%) scale(1);
+}
+body.has-custom-cursor {
+  cursor: none;
+}
+body.has-custom-cursor a,
+body.has-custom-cursor button {
+  cursor: none;
+}
+body.has-custom-cursor .cursor-dot,
+body.has-custom-cursor .cursor-ring {
+  opacity: 1;
+}
+body.cursor-hover .cursor-ring {
+  transform: translate(-50%, -50%) scale(1.65);
+  border-color: rgba(37, 99, 235, 0.8);
+}
+body.cursor-hover .cursor-dot {
+  background: transparent;
+}
+
+/* ==========================================================================
+   Scroll progress bar
+   ========================================================================== */
+#scrollProgress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, #2563eb, #6685fa);
+  z-index: 9998;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.1s linear;
+}
+
+/* ==========================================================================
+   "Como funciona" timeline connector
+   ========================================================================== */
+.timeline-line {
+  background: linear-gradient(to bottom, rgba(37, 99, 235, 0.05), rgba(37, 99, 235, 0.55), rgba(37, 99, 235, 0.05));
+}
+
+/* ==========================================================================
+   Marquee track (services keyword strip, not fabricated client logos)
+   ========================================================================== */
+.marquee-track {
+  display: flex;
+  width: max-content;
+}
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track {
+    animation: none;
+  }
+}
+
+/* ==========================================================================
+   Elegant preloader
+   ========================================================================== */
+#loader {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+html.dark #loader {
+  background: #0a0e17;
+}
+#loader.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.loader-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  border: 2.5px solid rgba(37, 99, 235, 0.15);
+  border-top-color: #2563eb;
+  animation: loader-spin 0.8s linear infinite;
+}
+@keyframes loader-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
